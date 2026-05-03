@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP MOD 10</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- Header -->
+    <header class="header">
+      <span class="header__brand">TP MOD 10</span>
+      <nav class="header__nav">
+        <a href="#" class="header__nav-link">Home</a>
+        <a href="#" class="header__nav-link">About</a>
+        <a href="#" class="header__nav-link">Contact</a>
+      </nav>
+    </header>
+  
+    <!-- Main -->
+    <main class="main">
+      <!-- Left: Image Panel -->
+      <aside class="image-panel">
+        <!-- <div class="image-panel__placeholder">gambar</div> -->
+        <img class="image-panel__img" src="hero-img.jpg" alt="hero-img" />
+      </aside>
+  
+      <!-- Right: Content Panel with Tabs -->
+      <section class="content-panel">
+        <div class="tabs">
+  
+          <!-- Tab Navigation -->
+          <nav class="tabs__nav">
+            <button class="tabs__tab tabs__tab--active" data-tab="tab1">TAB 1</button>
+            <button class="tabs__tab" data-tab="tab2">TAB 2</button>
+          </nav>
+  
+          <!-- Tab Panels -->
+          <div class="tabs__panels">
+  
+            <!-- Tab 1 -->
+            <div class="tabs__panel tabs__panel--active" id="tab1">
+              <div class="box-section__controls">
+                <label class="box-section__label" for="box-count">Jumlah box:</label>
+                <input class="box-section__input" type="number" id="box-count" min="1" max="100" value="5" />
+                <button class="box-section__btn" id="generate-btn">Generate</button>
+              </div>
+              <div class="box-section__grid" id="box-grid"></div>
+            </div>
+  
+            <!-- Tab 2 -->
+            <div class="tabs__panel" id="tab2">
+              <p style="font-size: 13px; color: #555;">Tab 2 content goes here.</p>
+            </div>
+  
+          </div>
+        </div>
+      </section>
+  
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="footer__copy">&copy; 2026 PBO Tel-U. All rights reserved.</span>
+      <nav class="footer__links">
+        <a href="#" class="footer__link">Privacy</a>
+        <a href="#" class="footer__link">Terms</a>
+        <a href="#" class="footer__link">Help</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
